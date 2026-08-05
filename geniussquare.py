@@ -198,7 +198,7 @@ def criar_tudo(resultados_dados=None):
 
 
 # ---------- Contagem de soluções (em thread separada) ----------
-LIMITE_CONTAGEM = 15000
+LIMITE_CONTAGEM = 20000
 
 _lock_contagem = threading.Lock()
 _id_calculo_atual = 0          # identifica qual é a requisição de cálculo mais recente
@@ -497,7 +497,6 @@ while rodando:
                         # Atualiza a lista de dados e reinicia a busca por soluções com a nova configuração do tabuleiro
                         if len(novos_dados) == 7:
                             resultados_dados = novos_dados
-                            iniciar_calculo_solucoes(resultados_dados)
 
         elif evento.type == pygame.MOUSEMOTION:
             if arrastando:
